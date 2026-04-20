@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#1e6e8a"/>
+      <stop offset="100%" stop-color="#0d4a62"/>
+    </radialGradient>
+    <pattern id="ropePattern" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)">
+      <rect width="4" height="8" fill="#1e8aaa" opacity="0.5"/>
+      <rect x="4" width="4" height="8" fill="#0d5a78" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer dark ring -->
+  <circle cx="100" cy="100" r="98" fill="#0d4a62"/>
+
+  <!-- Rope border — alternating dashes around the perimeter -->
+  <circle cx="100" cy="100" r="90" fill="none" stroke="#2a9ab8" stroke-width="6"
+    stroke-dasharray="6 5" stroke-linecap="round"/>
+  <circle cx="100" cy="100" r="83" fill="none" stroke="#1a7090" stroke-width="2"
+    stroke-dasharray="4 6" stroke-linecap="round"/>
+
+  <!-- Main filled circle -->
+  <circle cx="100" cy="100" r="80" fill="url(#bgGrad)"/>
+
+  <!-- Inner decorative ring -->
+  <circle cx="100" cy="100" r="76" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="72" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <!-- UR monogram — custom drawn to match UR style -->
+  <!-- U letter -->
+  <g transform="translate(100,100)" fill="white">
+    <!-- U - left stroke -->
+    <rect x="-38" y="-34" width="11" height="52" rx="2" fill="white"/>
+    <!-- U - right stroke -->
+    <rect x="3" y="-34" width="11" height="52" rx="2" fill="white"/>
+    <!-- U - bottom curve -->
+    <path d="M -38 18 Q -38 38 -13.5 38 Q 14 38 14 18" fill="none" stroke="white" stroke-width="11" stroke-linecap="round"/>
+
+    <!-- R letter -->
+    <!-- R - vertical stroke -->
+    <rect x="19" y="-34" width="11" height="68" rx="2" fill="white"/>
+    <!-- R - top bump -->
+    <path d="M 30 -34 Q 52 -34 52 -14 Q 52 6 30 6 L 30 -34" fill="white" opacity="0.9"/>
+    <!-- R - inner cutout to make R hollow bump -->
+    <path d="M 32 -26 Q 44 -26 44 -14 Q 44 -2 32 -2 Z" fill="url(#bgGrad)"/>
+    <!-- R - diagonal leg -->
+    <path d="M 30 6 L 52 34" stroke="white" stroke-width="11" stroke-linecap="round"/>
+  </g>
+
+  <!-- "UNIVERSITY OF RWANDA" text around bottom arc -->
+  <path id="arcBottom" d="M 22,100 A 78,78 0 0,0 178,100" fill="none"/>
+  <text font-family="Georgia, serif" font-size="9.5" fill="rgba(255,255,255,0.75)" letter-spacing="3" font-weight="bold">
+    <textPath href="#arcBottom" startOffset="4%">UNIVERSITY  OF  RWANDA</textPath>
+  </text>
+</svg>
